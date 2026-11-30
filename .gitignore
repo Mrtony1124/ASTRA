@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.pyc
+*.dll
+*.exe
+*.o
+*.obj
+*.npy
+.venv/
+results/
+data/
+figs/
